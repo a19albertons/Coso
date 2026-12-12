@@ -42,7 +42,7 @@ jobs:
 
             # Ejecuta el método estático de nuestro script de C# usando GameCI
             - name: Ejecutar comprobación en Unity
-              uses: game-ci/unity-builder@v4 # No actualizar versión más haya de la V5 rompe el funcionamento de unity version
+              uses: game-ci/unity-builder@v5 # No actualizar versión más haya de la V5 rompe el funcionamento de unity version
               with:
                   projectPath: ${{ env.PROJECT_PATH }}
                   # Indicamos a GameCI que ejecute tu script en lugar del Builder por defecto
