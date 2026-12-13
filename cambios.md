@@ -1,3 +1,3 @@
-# Coso v1.1.1
+# Coso v1.1.2
 
 - Actualizar dependencias
