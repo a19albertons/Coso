@@ -1,5 +1,10 @@
 # CHANGELOG
 
+## Version 1.1.3
+
+## Changed
+- Actualizar dependencias
+
 ## Version 1.1.2
 
 ## Changed
